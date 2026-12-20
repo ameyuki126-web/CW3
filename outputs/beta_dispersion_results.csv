@@ -1,0 +1,5 @@
+"Metric","Factor","F_statistic","p_value"
+"BrayCurtis","City",2.05743301589339,0.144
+"BrayCurtis","Cutotype",179.687831244166,0.001
+"Jaccard","City",5.65886790479005,0.022
+"Jaccard","Cutotype",0.0246328486427407,0.872
